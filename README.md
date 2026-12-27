@@ -19,3 +19,4 @@ A functional, multi-pane Windows File Explorer clone built using Python's `tkint
 2. Run the script:
    ```bash
    python explorer.py
+   ```

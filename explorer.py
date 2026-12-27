@@ -5,10 +5,7 @@ import datetime
 
 """
 Author: Brandon Donkersloot
-Assignment 4
-This program models a windows file explorer using the ttk module. 
-
- 
+This program models a Windows file explorer using the ttk module.
 """
 
 def on_item_selected_left(event):
